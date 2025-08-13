@@ -769,7 +769,6 @@ std::string safe_substring(const std::string& str, size_t pos, size_t len) {
 - **Guidelines:**
   - [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/)
   - [CWE/SANS TOP 25](https://cwe.mitre.org/top25/archive/2021/2021_cwe_top25.html)
-  - [SEI CERT C++ Coding Standard](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88046682)
 
 ---
 
