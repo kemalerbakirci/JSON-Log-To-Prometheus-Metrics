@@ -1,0 +1,18 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+# Find required dependencies
+find_dependency(Threads)
+
+# Try to find nlohmann_json
+find_dependency(nlohmann_json QUIET)
+if(NOT nlohmann_json_FOUND)
+    # If not found, the consumer needs to provide it
+    message(STATUS "nlohmann_json not found, please install it or use FetchContent")
+endif()
+
+# Include the exported targets
+include("${CMAKE_CURRENT_LIST_DIR}/JsonMetricsTargets.cmake")
+
+check_required_components(JsonMetrics)
